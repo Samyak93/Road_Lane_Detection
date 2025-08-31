@@ -1,0 +1,5 @@
+*************************** To run the project **********
+1. Open the Main Page in IDLE
+2. Run the Main Page.py.
+
+*Note: Install the tkvideo using command 'pip3 install tkvideo '
